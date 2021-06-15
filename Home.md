@@ -11,5 +11,5 @@
 ## What's in the box
 
 * [`.NET Core 3.1.x`](https://devblogs.microsoft.com/dotnet/announcing-net-core-3-1/) support
-* [`.NET 5](https://devblogs.microsoft.com/dotnet/introducing-net-5/) support
+* [`.NET 5`](https://devblogs.microsoft.com/dotnet/introducing-net-5/) support
 * And also still targeting .Net 4.5.2 and 4.6.2
